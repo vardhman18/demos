@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-    int n;
+    int n=2;
     cout << "Enter a positive integer: ";
     cin >> n;
     
